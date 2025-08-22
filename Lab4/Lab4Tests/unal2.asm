@@ -1,0 +1,6 @@
+.ORIG x1A00
+
+ADD R5, R5, #1
+RTI
+
+.END

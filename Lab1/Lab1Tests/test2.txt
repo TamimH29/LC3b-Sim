@@ -1,0 +1,12 @@
+        .ORIG x4800
+        ADD R2, R2, R1
+        JMP R4
+        JSR ROUT
+        LEA R0, ROUT
+        LSHF R1, R0, #1
+        ADD R1, R1, R0
+
+ROUT    AND R2, R2, #1
+        RET
+
+        TRAP x25

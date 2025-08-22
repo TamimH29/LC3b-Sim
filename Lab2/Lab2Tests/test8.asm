@@ -1,0 +1,11 @@
+    .ORIG x3000
+
+    LEA R1, NUM
+    ADD R2, R2, #1
+    LSHF R2, R2, #15
+    RSHFA R3, R2, #15
+    RSHFL R4, R2, #14
+
+NUM .FILL x7FFF
+
+.END

@@ -1,0 +1,16 @@
+    .ORIG x3000
+
+        LEA, R0, NUM
+        LDW R1, R2, #0
+        AND R3, R3, #0
+
+LOOP    STW R0, R1, #0
+        ADD R3, R3, #2
+        ADD R0, R0, #-1
+        BRnp LOOP
+
+        STW R4, R2, #0
+        HALT ;comment
+
+NUM     .FILL #10
+        .END

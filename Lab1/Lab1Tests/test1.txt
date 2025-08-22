@@ -1,0 +1,15 @@
+        .ORIG x4000
+        AND R1, R0, #1 ;comment
+        ADD R2, R2, R1
+        BR NEXT
+        AND R2, R2, R1
+        NOT R3, R3
+NEXT    LDW R4, R3, #4
+        LDB R3, R3, #0
+        STW R2, R4, #0
+        STB R2, R3, #3
+SHIFT   LSHF R3, R3, #2
+        RSHFL R4, R4, #1
+        RSHFA R2, R2, #0
+        .END
+
